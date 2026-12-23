@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="robots" content="noindex, nofollow" />
-<title>HoriCraft MenuTool テスト版（v0.6.7）— VPM導入ページ</title>
+<title>HoriCraft MenuTool テスト版（v0.6.8）— VPM導入ページ</title>
 <style>
   /* GitHub Primer Design System Tokens (Self-contained, zero external CDN) */
   :root {
@@ -343,7 +343,7 @@
         <span class="sep">/</span>
         <strong>vpm-beta</strong>
         <span class="Label Label--attention">テスター専用</span>
-        <span class="Label Label--accent">v0.6.7</span>
+        <span class="Label Label--accent">v0.6.8</span>
       </div>
       <button type="button" class="btn btn-sm" id="themeBtn">テーマ切替</button>
     </div>
@@ -395,7 +395,7 @@
       <div class="Box-body markdown-body">
         <ol>
           <li>上の <strong>「VCC / ALCOM に追加する」</strong> ボタンを押し、<code>HoriCraft テスト版（テスター専用）</code> リポジトリを追加します。<br />※すでに登録済みの方は、VCC / ALCOM で <strong>リポジトリを更新（再読み込み）</strong> するだけでOKです。ボタンで開かない場合は上のURLを手動登録してください。</li>
-          <li>テストしたいアバターのプロジェクト管理画面を開き、パッケージ一覧から <strong><code>HoriCraft MenuTool</code>（0.6.7）</strong> を追加します。</li>
+          <li>テストしたいアバターのプロジェクト管理画面を開き、パッケージ一覧から <strong><code>HoriCraft MenuTool</code>（0.6.8）</strong> を追加します。</li>
           <li>Unity を起動し、上部メニューの <strong><code>HoriCraft &gt; MenuTool</code></strong> からウィンドウを開いてお試しください。</li>
         </ol>
       </div>
@@ -403,12 +403,17 @@
 
     <section class="Box">
       <div class="Box-header">
-        <h2 class="Box-title">今回のテスト版（v0.6.7）の内容と確認ポイント</h2>
+        <h2 class="Box-title">今回のテスト版（v0.6.8）の内容と確認ポイント</h2>
       </div>
       <div class="Box-body markdown-body">
+        <h2>更新履歴</h2>
+        <ul>
+          <li><strong>v0.6.8</strong>：全メニューのボタン名が未読込・読込済み・表示中・再読込の4状態に応じて変わります。読み込み中は進捗バーを表示し、420px幅でもボタンが収まるよう調整しました。</li>
+        </ul>
+
         <h2>使える機能</h2>
         <ul>
-          <li><strong>メニュー整理（非破壊）</strong>：上部の <code>整理モード</code> をONにすると一覧ツリー＆円形メニュー両方でD&amp;D並び替え・フォルダ移動が可能（通常時は誤ドラッグ防止ロック／フォルダへ入れても自動で画面遷移せず連続仕分けできます）。<code>一括整理</code>（初期メニューまとめ・カテゴリ自動仕分け・一括アイコン補完・非表示項目の横断復元）、<code>VRCFury等も含めて表示</code>、参照元表示（Ping）、パラメータ名検索、256bit同期内訳、自動バックアップ復元。</li>
+          <li><strong>メニュー整理（非破壊）</strong>：上部の <code>整理モード</code> をONにすると一覧ツリー＆円形メニュー両方でD&amp;D並び替え・フォルダ移動が可能（通常時は誤ドラッグ防止ロック／フォルダへ入れても自動で画面遷移せず連続仕分けできます）。<code>一括整理</code>（初期メニューまとめ・カテゴリ自動仕分け・一括アイコン補完・非表示項目の横断復元）、<code>全メニューを読み込む（数秒）</code>、参照元表示（Ping）、パラメータ名検索、256bit同期内訳、自動バックアップ復元。</li>
           <li><strong>メニュー追加</strong>：<code>フォルダを作る</code>（8種の見本つき）、<code>小物・服のON/OFF（単品）</code>（ヒエラルキーからのD&amp;D即作成＋「★メニューON／メニューOFF 状態表」で開始時と表示／非表示を一目で切替）、サンプルアイコン100種。</li>
           <li><strong>今後のアップデート予定</strong>：<code>色変え・マテリアル変更</code>・<code>体型・けも耳・表情調整</code> は画面上 <code>Coming Soon</code> 表示になっています（公開後のアップデートで順次追加予定です）。</li>
         </ul>
@@ -434,7 +439,7 @@
             </tr>
             <tr>
               <th>テスト版バージョン</th>
-              <td><code>0.6.7</code></td>
+              <td><code>0.6.8</code></td>
             </tr>
             <tr>
               <th>必須パッケージ</th>
@@ -450,7 +455,7 @@
     </section>
 
     <footer>
-      <span>HoriCraft Tester Preview — MenuTool v0.6.7</span>
+      <span>HoriCraft Tester Preview — MenuTool v0.6.8</span>
       <span>Built with GitHub Primer style · <a href="https://horicraft.github.io/vpm-beta/index.json">index.json</a></span>
     </footer>
   </main>
