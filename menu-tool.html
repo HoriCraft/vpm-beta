@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="robots" content="noindex, nofollow" />
-<title>HoriCraft MenuTool テスト版（v0.6.19）— VPM導入ページ</title>
+<title>HoriCraft MenuTool テスト版（v1.0.0）— VPM導入ページ</title>
 <style>
   /* GitHub Primer Design System Tokens (Self-contained, zero external CDN) */
   :root {
@@ -343,7 +343,7 @@
         <span class="sep">/</span>
         <strong>vpm-beta</strong>
         <span class="Label Label--attention">テスター専用</span>
-        <span class="Label Label--accent">v0.6.19</span>
+        <span class="Label Label--accent">v1.0.0</span>
       </div>
       <button type="button" class="btn btn-sm" id="themeBtn">テーマ切替</button>
     </div>
@@ -394,8 +394,8 @@
       </div>
       <div class="Box-body markdown-body">
         <ol>
-          <li>上の <strong>「VCC / ALCOM に追加する」</strong> ボタンを押し、<code>HoriCraft テスト版（テスター専用）</code> リポジトリを追加します。<br />※すでに登録済みの方は、VCC / ALCOM で <strong>リポジトリを更新（再読み込み）</strong> するだけでOKです。ボタンで開かない場合は上のURLを手動登録してください。</li>
-          <li>テストしたいアバターのプロジェクト管理画面を開き、パッケージ一覧から <strong><code>HoriCraft MenuTool</code>（0.6.19）</strong> を追加します。</li>
+          <li>上の <strong>「VCC / ALCOM に追加する」</strong> ボタンを押し、<code>HoriCraft (Beta)</code> リポジトリを追加します。<br />※すでに登録済みの方は、VCC / ALCOM で <strong>リポジトリを更新（再読み込み）</strong> するだけでOKです。ボタンで開かない場合は上のURLを手動登録してください。</li>
+          <li>テストしたいアバターのプロジェクト管理画面を開き、パッケージ一覧から <strong><code>HoriCraft MenuTool</code>（1.0.0）</strong> を追加します。</li>
           <li>Unity を起動し、上部メニューの <strong><code>HoriCraft &gt; MenuTool</code></strong> からウィンドウを開いてお試しください。</li>
         </ol>
       </div>
@@ -403,11 +403,12 @@
 
     <section class="Box">
       <div class="Box-header">
-        <h2 class="Box-title">今回のテスト版（v0.6.19）の内容と確認ポイント</h2>
+        <h2 class="Box-title">今回のテスト版（v1.0.0）の内容と確認ポイント</h2>
       </div>
       <div class="Box-body markdown-body">
         <h2>更新履歴</h2>
         <ul>
+          <li><strong>v1.0.0</strong>｜本番配布と同じ内容に更新しました。自分で作った「More」フォルダと自動のページ送りを区別します。</li>
           <li><strong>v0.6.19</strong>｜アバター未選択時の左右の説明文を減らし、選択方法の案内を見やすくしました。</li>
           <li><strong>v0.6.18</strong>｜複数のシーンを開いているときも、別のシーンのアバターを選ぶと、そのシーンに切り替えて編集できます。アバターが未選択のときは、上の選択欄にドロップする案内を表示します。</li>
           <li><strong>v0.6.17</strong>｜9件以上の円形メニューは、最初の7件と8枠目の「More」を表示します。「More」で次のページへ進み、上の「戻る」で前のページに戻れます。一覧の区切りと、はみ出した項目をまとめる範囲も合わせました。</li>
@@ -421,20 +422,8 @@
           <li><strong>v0.6.8</strong>：全メニューのボタン名が未読込・読込済み・表示中・再読込の4状態に応じて変わります。読み込み中は進捗バーを表示し、420px幅でもボタンが収まるよう調整しました。</li>
         </ul>
 
-        <h2>使える機能</h2>
-        <ul>
-          <li><strong>メニュー整理（非破壊）</strong>：上部の <code>並び替え・移動</code> をONにすると一覧ツリー＆円形メニュー両方でD&amp;D並び替え・フォルダ移動が可能（通常時は誤ドラッグ防止ロック／フォルダへ入れても自動で画面遷移せず連続仕分けできます）。<code>⋯</code>（その他ツール）の <code>一括整理</code>（初期メニューまとめ・カテゴリ自動仕分け・一括アイコン補完・非表示項目の横断復元）、<code>全メニューを読み込む</code>、参照元表示（Ping）、パラメータ名検索、256bit同期内訳、自動バックアップ復元。</li>
-          <li><strong>メニュー追加</strong>：<code>フォルダを作る</code>（8種の見本つき）、<code>小物・服のON/OFF（単品）</code>（ヒエラルキーからのD&amp;D即作成＋「★メニューON／メニューOFF 状態表」で開始時と表示／非表示を一目で切替）、サンプルアイコン100種。</li>
-          <li><strong>今後のアップデート予定</strong>：<code>色変え・マテリアル変更</code>・<code>体型・けも耳・表情調整</code> は画面上 <code>Coming Soon</code> 表示になっています（公開後のアップデートで順次追加予定です）。</li>
-        </ul>
-
-        <h2>特に見ていただけると嬉しいポイント</h2>
-        <ol>
-          <li><strong>誤操作防止＆連続仕分けの手触り</strong>：<code>並び替え編集</code> ON時のみドラッグ移動でき、フォルダへ入れても元階層に留まって連続仕分けしやすいか。</li>
-          <li><strong>小物ON/OFFの「★状態表」</strong>：列名クリックで <code>★（開始時）</code> が動き、各行クリックで <code>表示／非表示</code> を迷わず切り替えられるか。</li>
-          <li><strong>Prefab / Prefab Variant 対応</strong>：Baseアバターや衣装Variant上でも、小物ON/OFFやフォルダが普通に作成・改名できるか。</li>
-          <li><strong>他社ツール併用＆VRChat実機</strong>：AAO: Avatar Optimizer / VRCFury / Modular Avatar / 可愛いポーズ等と併用してビルド・アップロードした際に警告や不具合が出ないか。</li>
-        </ol>
+        <h2>更新後の確認</h2>
+        <p>Unity の HoriCraft → MenuTool を開き、アバターを選んでメニューを読み込みます。フォルダの中身、ページ送り、小物のON/OFFが意図した通りか確認してください。</p>
 
         <h2>不具合報告・ご感想の送り方</h2>
         <p>
@@ -465,7 +454,7 @@
     </section>
 
     <footer>
-      <span>HoriCraft Tester Preview — MenuTool v0.6.19</span>
+      <span>HoriCraft Tester Preview — MenuTool v1.0.0</span>
       <span>Built with GitHub Primer style · <a href="https://horicraft.github.io/vpm-beta/index.json">index.json</a></span>
     </footer>
   </main>
